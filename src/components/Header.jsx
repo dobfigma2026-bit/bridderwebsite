@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
   ChevronDown,
@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { id: "home", label: "Home" },
   { id: "about", label: "About" },
   { id: "how-it-works", label: "How it Works" },
-  { id: "pools", label: "Pool Levels" },
+  { id: "clubs", label: "Club Levels" },
   { id: "faq", label: "FAQ" },
 ];
 
@@ -64,17 +64,13 @@ export default function Header({
   const closeMenu = () => setMenuOpen(false);
 
   const headerRef = useRef(null);
-  const navRef = useRef(null);
-  const linkRefs = useRef([]);
   const scrollLock = useRef(false);
   const tapInfo = useRef({ touch: false, wasOpen: false });
 
   const [activeId, setActiveId] = useState("home");
-  const [hoverId, setHoverId] = useState(null);
   const [openDd, setOpenDd] = useState(null); // desktop dropdown
   const [openGroup, setOpenGroup] = useState(null); // mobile accordion
   const [scrolled, setScrolled] = useState(false);
-  const [pill, setPill] = useState({ left: 0, width: 0, ready: false });
 
   /* ---------- Scroll state ---------- */
   useEffect(() => {
@@ -129,28 +125,6 @@ export default function Header({
     window.history.replaceState(null, "", href);
     window.setTimeout(() => (scrollLock.current = false), 900);
   };
-
-  /* ---------- Sliding pill ---------- */
-  const targetId = hoverId || activeId;
-
-  const measurePill = () => {
-    const index = NAV_LINKS.findIndex((l) => l.id === targetId);
-    const el = linkRefs.current[index];
-    const nav = navRef.current;
-    if (!el || !nav || el.offsetParent === null) return;
-    const a = el.getBoundingClientRect();
-    const n = nav.getBoundingClientRect();
-    setPill({ left: a.left - n.left, width: a.width, ready: true });
-  };
-
-  useLayoutEffect(measurePill, [targetId]);
-
-  useEffect(() => {
-    window.addEventListener("resize", measurePill);
-    if (document.fonts?.ready) document.fonts.ready.then(measurePill);
-    return () => window.removeEventListener("resize", measurePill);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [targetId]);
 
   /* ---------- Outside click, Escape ---------- */
   useEffect(() => {
@@ -345,27 +319,6 @@ export default function Header({
           flex: 1;
           min-width: 0;
         }
-
-        .nav-pill {
-          position: absolute;
-          top: 50%;
-          left: 0;
-          height: 40px;
-          margin-top: -20px;
-          border-radius: 30px;
-          background: linear-gradient(180deg, #0b7bf0 0%, #054aa8 100%);
-          border: 1px solid rgba(110, 190, 255, 0.7);
-          box-shadow:
-            0 0 18px rgba(0, 130, 255, 0.55),
-            inset 0 1px 0 rgba(255, 255, 255, 0.35);
-          opacity: 0;
-          pointer-events: none;
-          transition:
-            transform .45s cubic-bezier(.3, 1.2, .4, 1),
-            width .45s cubic-bezier(.3, 1.2, .4, 1),
-            opacity .3s ease;
-        }
-        .nav-pill.is-ready { opacity: 1; }
 
         .nav-item { position: relative; display: flex; }
 
@@ -747,7 +700,7 @@ export default function Header({
         @media (prefers-reduced-motion: reduce) {
           .header, .brand, .nav-item, .actions > *,
           .glow-line, .glow-line::after, .status-dot,
-          .nav-pill, .nav-link, .chev, .dropdown, .dropdown a, .dropdown button,
+          .nav-link, .chev, .dropdown, .dropdown a, .dropdown button,
           .menu-panel, .panel-item, .panel-sub, .panel-toggle svg,
           .header-connect, .header-connect::before, .menu-toggle svg {
             animation: none !important;
@@ -784,19 +737,9 @@ export default function Header({
 
           {/* Desktop navigation */}
           <nav
-            ref={navRef}
             className="nav"
             aria-label="Primary navigation"
-            onMouseLeave={() => setHoverId(null)}
           >
-            <span
-              className={`nav-pill${pill.ready ? " is-ready" : ""}`}
-              style={{
-                width: pill.width,
-                transform: `translateX(${pill.left}px)`,
-              }}
-              aria-hidden="true"
-            />
             {NAV_LINKS.map((link, i) => {
               const hasMenu = !!link.children;
               const isOpen = openDd === link.id;
@@ -814,14 +757,10 @@ export default function Header({
                 >
                   <a
                     href={`#${link.id}`}
-                    ref={(el) => (linkRefs.current[i] = el)}
                     className={`nav-link${activeId === link.id ? " active" : ""}`}
                     aria-current={activeId === link.id ? "true" : undefined}
                     aria-haspopup={hasMenu ? "true" : undefined}
                     aria-expanded={hasMenu ? isOpen : undefined}
-                    onMouseEnter={() => setHoverId(link.id)}
-                    onFocus={() => setHoverId(link.id)}
-                    onBlur={() => setHoverId(null)}
                     onPointerDown={(e) => {
                       tapInfo.current = {
                         touch: e.pointerType === "touch",

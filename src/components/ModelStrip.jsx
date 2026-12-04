@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 
-import autoPoolImg from "../Images/model-auto-pool.webp";
+import autoClubImg from "../Images/model-auto-club.webp";
 import noStakingImg from "../Images/model-no-staking.webp";
 import noReferralImg from "../Images/model-no-referral.webp";
 const POINTS = [
   {
-    title: "Auto Pool Income",
+    title: "Auto Club Income",
     text: "The only earning mechanism.",
-    img: autoPoolImg,
+    img: autoClubImg,
     alt: "Bitcoin coin stacks on a glowing blue platform",
   },
   {

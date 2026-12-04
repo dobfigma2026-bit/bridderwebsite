@@ -13,7 +13,7 @@ export default function RiskNotice() {
       <div className="risk-icon"><Info size={19} /></div>
       <div>
         <strong>Important risk notice</strong>
-        <p>Auto-pool participation is not risk-free and does not guarantee income. Payments, if any, depend on actual participant activity and the deployed contract's rules. Users may lose some or all funds. Verify the contract, token, fees, audit status, legal position and project operators independently. This demo is a frontend concept, not a live financial product.</p>
+        <p>Auto Club participation is not risk-free and does not guarantee income. Payments, if any, depend on actual participant activity and the deployed contract's rules. Users may lose some or all funds. Verify the contract, token, fees, audit status, legal position and project operators independently. This demo is a frontend concept, not a live financial product.</p>
       </div>
       </section>
       */}

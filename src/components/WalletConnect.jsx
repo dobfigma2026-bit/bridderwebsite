@@ -93,7 +93,7 @@ function LayersIcon() {
 const FEATURES = [
   { Icon: BoltIcon, title: "Quick & Secure", text: "Fast and safe access" },
   { Icon: ShieldIcon, title: "Verified Smart Contracts", text: "Contract address to be published" },
-  { Icon: LayersIcon, title: "Manage Pools", text: "View, participate and track easily" },
+  { Icon: LayersIcon, title: "Manage Clubs", text: "View, participate and track easily" },
 ];
 
 /* 3D wallet with coins on a neon podium (pure CSS / SVG) */
@@ -232,7 +232,7 @@ export default function WalletConnect({ walletAddress, shortenedAddress, walletE
         <div className="container wl-layout">
           <div className="wl-copy">
             <h2 className="wl-rv" style={{ "--i": 1 }}>Your wallet<em>Your control</em></h2>
-            <p className="wl-lead wl-rv" style={{ "--i": 2 }}>Connect a compatible wallet to access available pools, review contract details and manage your participation.</p>
+            <p className="wl-lead wl-rv" style={{ "--i": 2 }}>Connect a compatible wallet to access available clubs, review contract details and manage your participation.</p>
             <div className="wl-rv" style={{ "--i": 3 }}>
               <button className="wl-btn" onClick={connectWallet}>
                 <Wallet />{walletAddress ? shortenedAddress : "Connect Wallet"}<ArrowRight className="arr" />
@@ -241,7 +241,7 @@ export default function WalletConnect({ walletAddress, shortenedAddress, walletE
                 {walletError && <small className="connect-error">{walletError}</small>}
                 {walletAddress && <small className="connect-success"><Check size={14} /> Connected · {network || "Network detected"}</small>}
               </div>
-              <p className="wl-note">This preview does not execute a pool entry or any financial transaction.</p>
+              <p className="wl-note">This preview does not execute a club entry or any financial transaction.</p>
             </div>
           </div>
 

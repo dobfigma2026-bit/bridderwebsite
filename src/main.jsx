@@ -5,7 +5,7 @@ import Hero from "./components/Hero";
 import ModelStrip from "./components/ModelStrip";
 import About from "./components/About";
 import Process from "./components/Process";
-import Pools from "./components/Pools";
+import Clubs from "./components/Clubs";
 import SingleIncome from "./components/SingleIncome";
 import Faq from "./components/Faq";
 import WalletConnect from "./components/WalletConnect";
@@ -143,9 +143,8 @@ function App() {
         .connect-error,.connect-success { margin-top:12px; padding:8px 10px; border-radius:4px; font-size:9px; line-height:1.5; }
         @media (max-width:960px) { .nav { gap:16px; } .brand { width:170px; } .hero { grid-template-columns:1fr .9fr; gap:15px; } .hero h1 { font-size:61px; } }
         @media (max-width:680px) {
-          .container { width:min(100% - 34px,520px); } .header { height:70px; } .brand { width:145px; }
-          .menu-toggle { display:block; margin-left:auto; margin-right:12px; } .nav { display:none; position:absolute; top:70px; left:0; right:0; flex-direction:column; align-items:stretch; gap:0; padding:8px 17px; border:1px solid var(--line); border-radius:7px; background:#0a1228; box-shadow:0 20px 35px #0008; }
-          .nav-open { display:flex; } .nav a { padding:14px 5px; border-bottom:1px solid var(--line); } .nav a:last-child { border-bottom:0; } .header-connect { padding:9px 10px; font-size:0; gap:5px; } .header-connect svg { width:16px; }
+          .container { width:min(100% - 34px,520px); }
+          .header-connect { padding:9px 10px; font-size:0; gap:5px; } .header-connect svg { width:16px; }
           .about-layout h2,.section-heading h2,.single-income-layout h2 { font-size:43px; letter-spacing:-2.5px; } .section { padding-bottom:75px; }
         }
         @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
@@ -163,7 +162,7 @@ function App() {
         <ModelStrip />
         <About />
         <Process />
-        <Pools />
+        <Clubs />
         <SingleIncome />
         <Faq />
         <WalletConnect
@@ -210,7 +209,7 @@ function App() {
       .button-outline:hover, .button-quiet:hover { box-shadow:0 0 22px #00c8ff38; }
       .nav-link:hover, .nav-link.active { color:#FFB800; }
       .dropdown a:hover, .faq-question:hover strong { color:#00C8FF; }
-      .income-panel, .pool-config-note {
+      .income-panel, .club-config-note {
         background:linear-gradient(145deg,#101B42,#080D23);
         border-color:#183A83;
       }

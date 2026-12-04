@@ -202,16 +202,16 @@ export default function About() {
 
             <div className="about-copy">
               <p>
-                BRIDDER is a focused auto-pool concept inspired by the pool-flow
-                structure of AutoPoolHub. The experience is designed to make the
-                participation process, pool levels and contract rules easier to
+                BRIDDER is a focused auto club concept inspired by the club-flow
+                structure of established club models. The experience is designed to make the
+                participation process, club levels and contract rules easier to
                 understand.
               </p>
 
               <div className="about-notice">
                 <Info size={34} strokeWidth={1.6} />
                 <p>
-                  The BRIDDER income model is limited to auto-pool participation
+                  The BRIDDER income model is limited to Auto Club participation
                   only. No other income programme is included in this presentation.
                 </p>
               </div>

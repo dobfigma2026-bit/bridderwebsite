@@ -374,7 +374,7 @@ export default function Footer() {
               </h2>
               <div className="f-income">
                 <ChevronsRight className="f-chev l" size={30} strokeWidth={3} aria-hidden="true" />
-                <span className="f-pill">Auto Pool Income Only</span>
+                <span className="f-pill">Auto Club Income Only</span>
                 <ChevronsRight className="f-chev r" size={30} strokeWidth={3} aria-hidden="true" />
               </div>
             </div>

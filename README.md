@@ -1,6 +1,6 @@
-# BRIDDER Auto-Pool Website (React + Vite)
+# BRIDDER Auto Club Website (React + Vite)
 
-A responsive, single-page React website concept for BRIDDER, using the supplied BRIDDER logo and AutoPoolHub as a structural/content reference.
+A responsive, single-page React website concept for BRIDDER, using the supplied BRIDDER logo and established club structures as a structural/content reference.
 
 ## Run locally
 
@@ -25,10 +25,10 @@ npm run build
 ## Website sections
 
 - BRIDDER branded navigation and hero
-- Single income model statement: Auto Pool Income Only
+- Single income model statement: Auto Club Income Only
 - About BRIDDER
-- 3-step auto-pool process
-- 12 illustrative pool-level cards
+- 3-step Auto Club process
+- 12 illustrative club-level cards
 - Income model clarification (no staking/referral/rank/trading/mining income)
 - FAQ
 - Wallet account connection preview
@@ -36,10 +36,10 @@ npm run build
 
 ## Important project notes
 
-- The supplied AutoPoolHub website was used as a reference for the general auto-pool concept and 12-level visual structure.
-- BRIDDER is presented as having **auto-pool income only**. The site intentionally excludes staking, referral commissions, rank bonuses, mining, trading and other income streams.
-- The 12 pool cards are illustrative and must be checked against BRIDDER's actual contract configuration.
-- Pool entry amounts, payout rules, participant counts, cycle duration, token/USDT details, official network, contract address and audit details were not provided, so they are not invented in this template.
+- A general club model was used as a reference for the 12-level visual structure.
+- BRIDDER is presented as having **Auto Club income only**. The site intentionally excludes staking, referral commissions, rank bonuses, mining, trading and other income streams.
+- The 12 club cards are illustrative and must be checked against BRIDDER's actual contract configuration.
+- Club entry amounts, payout rules, participant counts, cycle duration, token/USDT details, official network, contract address and audit details were not provided, so they are not invented in this template.
 - The Connect Wallet button only requests account access from an injected wallet and displays the connected address/network. It does not call any BRIDDER contract or send transactions.
 - No smart contract, backend, admin panel, live analytics or payment processing is included.
 - Do not publish projected or guaranteed income claims. Add only contract-verified information and clear risk disclosures.

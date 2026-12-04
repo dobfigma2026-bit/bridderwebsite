@@ -42,10 +42,10 @@ function Chevrons() {
 
 const STEPS = [
   { step: "STEP 01", name: "ACCESS", title: "Connect your wallet", Icon: Wallet, img: walletOrb,
-    text: "Connect a compatible Web3 wallet to access the automated auto-pool and start participating in the staking cycle." },
-  { step: "STEP 02", name: "PARTICIPATE", title: "Enter an available pool", Icon: Network, img: hierarchyOrb,
-    text: "Select an active pool based on the terms and join to be included in the next auto-cycle round for reward distribution." },
-  { step: "STEP 03", name: "POOL CYCLE", title: "Pool cycle & re-entry", Icon: RefreshCw, img: refreshOrb,
+    text: "Connect a compatible Web3 wallet to access the automated Auto Club and start participating in the staking cycle." },
+  { step: "STEP 02", name: "PARTICIPATE", title: "Enter an available club", Icon: Network, img: hierarchyOrb,
+    text: "Select an active club based on the terms and join to be included in the next auto-cycle round for reward distribution." },
+  { step: "STEP 03", name: "CLUB CYCLE", title: "Club cycle & re-entry", Icon: RefreshCw, img: refreshOrb,
     text: "A fully automated cycle that processes rewards and re-enters participants into the next round for continuous and compounding benefits." },
 ];
 
@@ -134,8 +134,8 @@ export default function Process() {
         <span className="pr-arc" aria-hidden="true" /><span className="pr-arc a2" aria-hidden="true" />
         <div className="container section-inner">
           <div className="pr-head">
-            <h2 className="pr-rv" style={{ "--i": 1 }}>How the auto<span className="hy">-</span>pool<em>cycle works</em></h2>
-            <p className="pr-lead pr-rv" style={{ "--i": 2 }}>A simple, automated system that runs in a continuous cycle to keep the pool active and growing for long-term and consistent rewards.</p>
+            <h2 className="pr-rv" style={{ "--i": 1 }}>How the Auto<span className="hy"> </span>Club<em>cycle works</em></h2>
+            <p className="pr-lead pr-rv" style={{ "--i": 2 }}>A simple, automated system that runs in a continuous cycle to keep the club active and growing for long-term and consistent rewards.</p>
           </div>
 
           <div className="pr-grid">

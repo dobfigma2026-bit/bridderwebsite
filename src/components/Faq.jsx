@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Coins, Layers, Link2, Settings, ShieldAlert, Wallet } from "lucide-react";
 
 const QUESTIONS = [
-  { Icon: Layers, q: "What is BRIDDER?", a: "BRIDDER is presented here as a single-model auto-pool platform concept. Its only intended income mechanism is participation in the auto-pool system, subject to the final published smart-contract rules." },
-  { Icon: Coins, q: "Does BRIDDER offer staking, referral or rank income?", a: "No. BRIDDER is being positioned with auto-pool income only. This website intentionally does not present staking rewards, referral commissions, rank bonuses, mining income or any other earning programme." },
-  { Icon: Settings, q: "How does the auto-pool cycle work?", a: "The reference concept uses pool participation, contract-defined payment routing and an automatic re-entry cycle. BRIDDER's exact participant count, queue rules, payout order and re-entry conditions must be confirmed from its deployed contract and official documentation." },
-  { Icon: Wallet, q: "What are the pool entry amounts?", a: "The actual BRIDDER level amounts have not been supplied. They should be published only after the project team confirms the official contract configuration. No prices or earnings are fabricated in this demo." },
-  { Icon: ShieldAlert, q: "Is income guaranteed?", a: "No income is guaranteed. Pool participation carries risk, including the risk of losing some or all funds. Outcomes depend on actual participant activity, contract rules and network conditions." },
+  { Icon: Layers, q: "What is BRIDDER?", a: "BRIDDER is presented here as a single-model Auto Club platform concept. Its only intended income mechanism is participation in the Auto Club system, subject to the final published smart-contract rules." },
+  { Icon: Coins, q: "Does BRIDDER offer staking, referral or rank income?", a: "No. BRIDDER is being positioned with Auto Club income only. This website intentionally does not present staking rewards, referral commissions, rank bonuses, mining income or any other earning programme." },
+  { Icon: Settings, q: "How does the Auto Club cycle work?", a: "The reference concept uses club participation, contract-defined payment routing and an automatic re-entry cycle. BRIDDER's exact participant count, queue rules, payout order and re-entry conditions must be confirmed from its deployed contract and official documentation." },
+  { Icon: Wallet, q: "What are the club entry amounts?", a: "The actual BRIDDER level amounts have not been supplied. They should be published only after the project team confirms the official contract configuration. No prices or earnings are fabricated in this demo." },
+  { Icon: ShieldAlert, q: "Is income guaranteed?", a: "No income is guaranteed. Club participation carries risk, including the risk of losing some or all funds. Outcomes depend on actual participant activity, contract rules and network conditions." },
   { Icon: Link2, q: "Can I connect my wallet on this demo?", a: "The Connect Wallet button can request account access from an injected wallet such as MetaMask. This demo does not send transactions, request token approvals, collect private keys or interact with a BRIDDER smart contract." },
 ];
 
@@ -152,7 +152,7 @@ export default function Faq() {
             <div>
               <h2 className="fq-rv" style={{ "--i": 1 }}>Clear answers<em>No confusion</em></h2>
               <div className="fq-swoosh fq-rv" style={{ "--i": 2 }} />
-              <p className="fq-lead fq-rv" style={{ "--i": 3 }}>Understand the model and its risks before connecting a wallet or participating in any pool.</p>
+              <p className="fq-lead fq-rv" style={{ "--i": 3 }}>Understand the model and its risks before connecting a wallet or participating in any club.</p>
             </div>
             <div className="fq-rv" style={{ "--i": 2 }}><FaqArt /></div>
           </div>

@@ -529,7 +529,7 @@ export default function Hero({ walletAddress, shortenedAddress, walletError, net
         <div className="hero container">
         <div className="hero-copy">
           <div className="eyebrow rise" style={{ "--d": 0 }}>
-            <span className="eyebrow-line" /> THE AUTO-POOL NETWORK
+            <span className="eyebrow-line" /> THE AUTO CLUB NETWORK
           </div>
 
           <h1 className="rise" style={{ "--d": 1 }}>
@@ -538,17 +538,17 @@ export default function Hero({ walletAddress, shortenedAddress, walletError, net
           </h1>
 
           <p className="hero-lead rise" style={{ "--d": 2 }}>
-            BRIDDER is built around one earning model — <strong>Auto Pool Income</strong>{" "}
+            BRIDDER is built around one earning model — <strong>Auto Club Income</strong>{" "}
             No staking income. No referral commissions. No rank rewards. Just one clearly
-            defined pool mechanism.
+            defined club mechanism.
           </p>
 
           <div className="hero-actions rise" style={{ "--d": 3 }}>
             <a className="button button-primary" href="#how-it-works">
               Explore how it works <ArrowUpRight size={18} />
             </a>
-            <a className="button button-quiet" href="#pools">
-              Explore pool structure <ArrowDown size={18} />
+              <a className="button button-quiet" href="#clubs">
+              Explore club structure <ArrowDown size={18} />
             </a>
           </div>
 
@@ -557,7 +557,7 @@ export default function Hero({ walletAddress, shortenedAddress, walletError, net
               <ShieldCheck size={28} /> <b>Contract-defined rules</b>
             </span>
             <span>
-              <Layers size={28} /> <b>Pool-based model</b>
+              <Layers size={28} /> <b>Club-based model</b>
             </span>
             <span>
               <RefreshCw size={28} /> <b>Cycle &amp; re-entry concept</b>
@@ -596,7 +596,7 @@ export default function Hero({ walletAddress, shortenedAddress, walletError, net
 
           <div className="chip-link" aria-hidden="true" />
           <div className="visual-chip chip-top">
-            <Zap size={18} /> AUTO POOL
+            <Zap size={18} /> AUTO CLUB
           </div>
           <div className="visual-chip chip-bottom">
             <CircleDollarSign size={18} /> SINGLE INCOME MODEL

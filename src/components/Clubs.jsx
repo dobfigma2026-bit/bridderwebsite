@@ -190,13 +190,13 @@ function useInView(threshold = 0.08) {
   return [ref, seen];
 }
 
-export default function Pools() {
+export default function Clubs() {
   const [ref, seen] = useInView();
   return (
     <>
       <style>{`
-        .pools-section{--pl-cyan:var(--cyan,#19d3ff);position:relative;padding:clamp(56px,8vw,100px) 0 clamp(90px,11vw,150px);background:radial-gradient(ellipse 60% 40% at 15% 0%,#0a3a8f40,transparent 70%),radial-gradient(ellipse 70% 30% at 50% 100%,#0b4fd155,transparent 70%),#02060f;overflow:hidden;color:#fff}
-        .pools-section .pl-wrap{position:relative;z-index:2}
+        .clubs-section{--cl-cyan:var(--cyan,#19d3ff);position:relative;padding:clamp(56px,8vw,100px) 0 clamp(90px,11vw,150px);background:radial-gradient(ellipse 60% 40% at 15% 0%,#0a3a8f40,transparent 70%),radial-gradient(ellipse 70% 30% at 50% 100%,#0b4fd155,transparent 70%),#02060f;overflow:hidden;color:#fff}
+        .clubs-section .pl-wrap{position:relative;z-index:2}
         .pl-wave{position:absolute;z-index:0;left:-15%;right:-15%;bottom:-170px;height:300px;border-radius:50%;border-top:2px solid #2aa5ff99;background:radial-gradient(ellipse at 50% 0,#1b7bff55,transparent 60%);animation:pl-wave 7s ease-in-out infinite;pointer-events:none}
         .pl-wave.w2{bottom:-200px;left:-5%;right:-30%;border-top-color:#19d3ff55;animation-delay:-3s}
         @keyframes pl-wave{50%{opacity:.5;transform:translateY(8px)}}
@@ -243,30 +243,32 @@ export default function Pools() {
         @media (max-width:819px){.pl-grid{grid-template-columns:repeat(2,1fr)}}
         @media (max-width:539px){.pl-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto}.pl-tag i{display:none}}
         @media (prefers-reduced-motion:reduce){
-          .pools-section *,.pools-section *:before,.pools-section *:after{animation:none!important;transition:none!important}
+          .clubs-section *,.clubs-section *:before,.clubs-section *:after{animation:none!important;transition:none!important}
           .pl-rv{opacity:1;transform:none}
         }
       `}</style>
 
       <Defs />
 
-      <section className={`pools-section ${seen ? "pl-on" : ""}`} id="pools" ref={ref}>
+      <section className={`clubs-section ${seen ? "pl-on" : ""}`} id="clubs" ref={ref}>
         <span className="pl-wave" aria-hidden="true" /><span className="pl-wave w2" aria-hidden="true" />
         <div className="container pl-wrap">
-          <h2 className="pl-rv" style={{ "--i": 1 }}>Explore The <em>Pool Levels </em></h2>
-          <p className="pl-lead pl-rv" style={{ "--i": 2 }}>The reference structure uses a 12-level pool system. These pools are a visual framework only, confirm whether BRIDDER uses all 12 levels and publish the actual entry amounts from its official contract configuration.</p>
+          <h2 className="pl-rv" style={{ "--i": 1 }}>Explore The <em>Club Levels </em></h2>
+          <p className="pl-lead pl-rv" style={{ "--i": 2 }}>The reference structure uses a 12-level club system. These clubs are a visual framework only, confirm whether BRIDDER uses all 12 levels and publish the actual entry amounts from its official contract configuration.</p>
 
           <div className="pl-grid">
             {LEVELS.map(({ Icon, entry }, i) => {
-              const num = String(i + 1).padStart(2, "0");
+              const level = i + 1;
+              const num = String(level).padStart(2, "0");
+              const title = `Standard Club ${level}`;
               return (
                 <article className="pl-card pl-rv" style={{ "--i": i + 3 }} key={num}>
                   <div className="pl-in">
-                    <div className="pl-tab"><span>POOL LEVEL</span><b>{num}</b></div>
+                    <div className="pl-tab"><span>STANDARD CLUB</span><b>{num}</b></div>
                     <div className="pl-body">
                       <div className="pl-ico" style={{ "--i": i }}><span className="pl-plat" /><Icon /></div>
                       <div className="pl-info">
-                        <h3>Pool level {num}</h3>
+                        <h3>{title}</h3>
                         <p><i />Based on the contract</p>
                       </div>
                     </div>
@@ -280,7 +282,7 @@ export default function Pools() {
             })}
           </div>
 
-          <p className="pl-foot pl-rv" style={{ "--i": 16 }}>No pool levels, entry prices, payout multipliers or projected earnings are claimed without verified configuration.</p>
+          {/* <p className="pl-foot pl-rv" style={{ "--i": 16 }}>No club levels, entry prices, payout multipliers or projected earnings are claimed without verified configuration.</p> */}
         </div>
       </section>
     </>

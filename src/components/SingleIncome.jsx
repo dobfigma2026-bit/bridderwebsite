@@ -125,7 +125,7 @@ export default function SingleIncome() {
 
         <div className="container si-layout">
           <div>
-            <h2 className="si-rv" style={{ "--i": 1 }}>Auto Pool<em>And only Auto Pool</em></h2>
+            <h2 className="si-rv" style={{ "--i": 1 }}>Auto Club<em>And only Auto Club</em></h2>
             <p className="si-lead si-rv" style={{ "--i": 2 }}>BRIDDER is not presented as a multi-income platform. Its website, dashboard and official communication should all describe the same single earning mechanism.</p>
           </div>
 
@@ -142,7 +142,7 @@ export default function SingleIncome() {
                   </div></div>
                   <span className="si-floor" />
                 </div>
-                <div className="si-copy"><small>ONLY EARNING MECHANISM</small><strong>Auto Pool Income</strong></div>
+                <div className="si-copy"><small>ONLY EARNING MECHANISM</small><strong>Auto Club Income</strong></div>
                 <span className="si-coinwrap"><span className="si-check"><Check /></span></span>
               </div>
 
@@ -150,7 +150,7 @@ export default function SingleIncome() {
                 {EXCLUDED.map((t, k) => (<span key={t} style={{ "--k": k }}><X />{t}</span>))}
               </div>
 
-              <div className="si-foot"><ShieldCheck />All pool activity must follow verified contract rules.</div>
+              <div className="si-foot"><ShieldCheck />All club activity must follow verified contract rules.</div>
             </div></div>
           </div>
         </div>
